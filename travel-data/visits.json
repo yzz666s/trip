@@ -1378,5 +1378,233 @@
     ],
     "created_at": "2026-12-26T03:43:40.073230Z",
     "updated_at": "2026-12-26T03:43:40.073230Z"
+  },
+  {
+    "adcode": "610100",
+    "city_name": "西安",
+    "province_name": "陕西省",
+    "province_adcode": "610000",
+    "lng": 108.948,
+    "lat": 34.2632,
+    "visit_date": null,
+    "date_precision": "day",
+    "sort_order": 25,
+    "note": "",
+    "tags": [],
+    "cover_photo_id": 179825852807500,
+    "is_visited": true,
+    "photos": [
+      {
+        "id": 179825852807500,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807500.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807500.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 2.2346,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807501,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807501.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807501.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 2.2346,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807502,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807502.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807502.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 2.2346,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807503,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807503.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807503.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 0.8194,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807504,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807504.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807504.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 2.2346,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807505,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807505.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807505.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 2.2346,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807506,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807506.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807506.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 2.2346,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807507,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807507.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807507.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807508,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807508.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807508.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807509,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807509.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807509.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 2.2346,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807510,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807510.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807510.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807511,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807511.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807511.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807512,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807512.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807512.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 1.6719,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807513,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807513.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807513.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 0.9591,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807514,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807514.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807514.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 2.2346,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807515,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807515.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807515.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 0.75,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807516,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807516.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807516.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 2.2346,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807517,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807517.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807517.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 1.3333,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      },
+      {
+        "id": 179825852807518,
+        "city_adcode": "610100",
+        "file_path": "travel-data/media/large/179825852807518.webp",
+        "thumb_path": "travel-data/media/thumb/179825852807518.webp",
+        "caption": "",
+        "tags": [],
+        "taken_at": null,
+        "aspect_ratio": 2.2346,
+        "created_at": "2026-12-26T04:15:28.075093Z"
+      }
+    ],
+    "created_at": "2026-12-26T04:15:28.075093Z",
+    "updated_at": "2026-12-26T04:15:28.075093Z"
   }
 ]
