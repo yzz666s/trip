@@ -1413,24 +1413,6 @@
     "updated_at": "2026-12-26T03:43:40.073230Z"
   },
   {
-    "adcode": "640100",
-    "city_name": "银川",
-    "province_name": "宁夏回族自治区",
-    "province_adcode": "640000",
-    "lng": 106.2782,
-    "lat": 38.4664,
-    "visit_date": "2026-12-01",
-    "date_precision": "month",
-    "sort_order": 0,
-    "note": "",
-    "tags": [],
-    "is_visited": true,
-    "photos": [],
-    "created_at": "2026-12-26T04:26:34.287Z",
-    "updated_at": "2026-12-26T04:26:34.287Z",
-    "cover_photo_id": null
-  },
-  {
     "adcode": "510100",
     "city_name": "成都",
     "province_name": "四川省",
@@ -1845,5 +1827,23 @@
     ],
     "created_at": "2026-12-26T04:21:34.116671Z",
     "updated_at": "2026-12-26T04:22:07.523178Z"
+  },
+  {
+    "adcode": "640100",
+    "city_name": "银川",
+    "province_name": "宁夏回族自治区",
+    "province_adcode": "640000",
+    "lng": 106.2782,
+    "lat": 38.4664,
+    "visit_date": null,
+    "date_precision": "month",
+    "sort_order": 0,
+    "note": "",
+    "tags": [],
+    "is_visited": true,
+    "photos": [],
+    "created_at": "2026-12-26T04:26:34.287Z",
+    "updated_at": "2026-12-26T04:28:48.492Z",
+    "cover_photo_id": null
   }
 ]
